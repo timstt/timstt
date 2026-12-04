@@ -155,18 +155,4 @@ Users submit and vote on ideas, the team prioritizes them by **RICE**, and a pub
 
 ---
 
-## 🗺️ My PM Roadmap
-
-I'm working through my own project management study plan, block by block:
-
-| | Block | Topics |
-|:-:|---|---|
-| ✅ | **1. Foundation** | SDLC, Scrum, Kanban, Scrumban, PMBOK process groups, RACI, critical path |
-| ✅ | **2. Requirements** | FR vs NFR, SRS vs PRD, elicitation, Epic → User Story, INVEST, DoR / AC / DoD, kickoff |
-| ✅ | **3. Estimation & presale** | Story Points, Planning Poker, PERT, Velocity, MoSCoW, RICE, WSJF, MVP, roadmap |
-| 🔄 | **4. Technical base** | HTTP / REST / API, databases, Git & CI/CD, environments, change management, DORA, RCA |
-| 🔄 | **5. Money & delivery** | Sprint cost, burn rate, EVM (CPI / SPI), contract types, project closure, SLA & support |
-
----
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:512BD4&height=100&section=footer" width="100%" alt="footer"/>
