@@ -149,11 +149,26 @@ Users submit and vote on ideas, the team prioritizes them by **RICE**, and a pub
 
 ---
 
-## 🔥 GitHub Streak
+## 🎲 Fun facts
+
+- 🧑‍💼 On Car Shipping System I was the developer **and** the PM at once, so I assigned Jira tickets to myself and then reported on them to myself.
+- 💸 *Skynemos* is Ukrainian for "let's chip in". The bot exists so I never have to text friends "hey, Netflix money?" again.
+- 📊 I study RICE for PM interviews and then build an app that prioritizes ideas by RICE. Double the practice.
+
+## ⏳ Where my time actually goes
+
+```mermaid
+pie showData
+    "Writing code" : 30
+    "Reading the error message again" : 20
+    "Moving Jira cards to Done" : 15
+    "Naming variables" : 10
+    "Studying for PM interviews" : 25
+```
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=timstt&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+*"It works on my machine" is not a release criterion.* 🚀
 
 </div>
 
