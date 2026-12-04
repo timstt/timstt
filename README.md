@@ -101,6 +101,33 @@ Users submit and vote on ideas, the team prioritizes them by **RICE**, and a pub
 
 ---
 
+## 🧠 Skills
+
+### Hard skills · Project management
+
+| Area | Skills |
+|---|---|
+| 🔁 **Methodologies** | SDLC, Scrum, Kanban, Scrumban, Waterfall, PMBOK process groups |
+| 🗂️ **Planning** | Project charter, WBS, critical path, RACI, roadmap |
+| ⚠️ **Risk management** | Risk identification, risk register, mitigation plans, change management |
+| 📄 **Requirements** | FR vs NFR, SRS & PRD, elicitation & interviews, Epics → User Stories (INVEST), DoR / AC / DoD |
+| 📏 **Estimation & prioritization** | Story Points, Planning Poker, PERT, Velocity & Capacity, MoSCoW, RICE, WSJF |
+| 💰 **Budget & contracts** | Sprint cost, burn rate, EVM (CPI / SPI), Fixed Price, T&M, Retainer |
+| 🚀 **Delivery & quality** | UAT, release notes, CI/CD basics, DORA metrics, RCA, blameless post-mortem, SLA & L1–L3 support |
+
+### Soft skills
+
+| | |
+|---|---|
+| 🗣️ **Communication** | Clear written docs and status updates, English B2 |
+| 🤝 **Teamwork** | Coordinated system integration in a team of 5 |
+| 🎯 **Ownership** | Take a product from the idea to the release |
+| 🧩 **Structured thinking** | Break big goals into a backlog of small, clear tasks |
+| ⏱️ **Time management** | Plan in sprints, track progress, keep deadlines |
+| 📚 **Fast learner** | Pick up new tools and domains on the go |
+
+---
+
 ## 🛠️ Tech Stack
 
 <table>
