@@ -149,16 +149,11 @@ Users submit and vote on ideas, the team prioritizes them by **RICE**, and a pub
 
 ---
 
-## 📊 GitHub Stats
+## 🔥 GitHub Streak
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=timstt&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=timstt&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-
 <img src="https://streak-stats.demolab.com?user=timstt&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=timstt&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph"/>
 
 </div>
 
