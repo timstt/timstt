@@ -19,16 +19,9 @@
 
 ## 🧭 Right now
 
-```csharp
-var tymofii = new Engineer
-{
-    Role       = "Aspiring PM · .NET / Backend dev",
-    Learning   = ["Scrum & Kanban", "Requirements & User Stories",
-                  "Estimation: PERT, RICE, WSJF", "Budgeting & EVM"],
-    Building   = "Roadmap Hub: feedback & roadmap voting app, my path to full-stack",
-    LookingFor = "Junior PM or .NET / backend role",
-};
-```
+- 📚 **Learning:** project management end to end: Scrum & Kanban, requirements and User Stories, estimation (PERT, RICE, WSJF), budgeting and EVM.
+- 🛠️ **Building:** **Roadmap Hub**, a feedback & roadmap voting web app, my path to full-stack.
+- 🎯 **Looking for:** junior PM or .NET / backend role.
 
 ---
 
