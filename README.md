@@ -149,27 +149,4 @@ Users submit and vote on ideas, the team prioritizes them by **RICE**, and a pub
 
 ---
 
-## 🎲 Fun facts
-
-- 🧑‍💼 On Car Shipping System I was the developer **and** the PM at once, so I assigned Jira tickets to myself and then reported on them to myself.
-- 💸 *Skynemos* is Ukrainian for "let's chip in". The bot exists so I never have to text friends "hey, Netflix money?" again.
-- 📊 I study RICE for PM interviews and then build an app that prioritizes ideas by RICE. Double the practice.
-
-## ⏳ Where my time actually goes
-
-```mermaid
-pie showData
-    "Writing code" : 30
-    "Reading the error message again" : 20
-    "Moving Jira cards to Done" : 15
-    "Naming variables" : 10
-    "Studying for PM interviews" : 25
-```
-
-<div align="center">
-
-*"It works on my machine" is not a release criterion.* 🚀
-
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:512BD4&height=100&section=footer" width="100%" alt="footer"/>
