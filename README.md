@@ -121,7 +121,7 @@ Users submit and vote on ideas, the team prioritizes them by **RICE**, and a pub
 |---|---|
 | 🗣️ **Communication** | Clear written docs and status updates, English B2 |
 | 👑 **Leadership** | Split the work into zones and led system integration in a team of 5 |
-| 🤝 **Teamwork** | Work through issues, pull requests and code reviews with teammates |
+| 🤝 **Teamwork** | Team player: easy to work with, open to feedback, I help teammates get things done |
 | 🎯 **Ownership** | Take a product from the idea to the release |
 | 🧩 **Structured thinking** | Break big goals into a backlog of small, clear tasks |
 | ⏱️ **Time management** | Plan in sprints, track progress, keep deadlines |
