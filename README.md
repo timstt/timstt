@@ -19,7 +19,7 @@
 
 ## 🧭 Right now
 
-- 📚 **Learning:** project management end to end: Scrum & Kanban, requirements and User Stories, estimation (PERT, RICE, WSJF), budgeting and EVM.
+- 📚 **Learning:** full-stack web development: JavaScript & TypeScript, React, Express, PostgreSQL, Docker. Also going deeper into ASP.NET MVC for backend roles.
 - 🛠️ **Building:** **Roadmap Hub**, a feedback & roadmap voting web app, my path to full-stack.
 - 🎯 **Looking for:** junior PM or .NET / backend role.
 
