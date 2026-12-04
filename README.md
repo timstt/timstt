@@ -62,23 +62,6 @@ Ordering cars from US auctions and shipping them to the client.
 </td>
 <td width="50%" valign="top">
 
-### 🛰️ Secure Telemetry Channel
-<sub>university · team of 5 · system integration · code private</sub>
-
-Telemetry over a narrow, lossy, eavesdropped channel:<br>
-perceptron → Huffman → DP knapsack → greedy queue → AES-CTR + HMAC, tuned by a genetic algorithm.
-
-- I owned the **system as a whole** and the greedy queue
-- Runner, metrics and **CI** on GitHub Actions
-- **295** tests, all acceptance cases green
-
-`C#` `.NET 8` `GitHub Actions`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### 💸 [Skynemos](https://github.com/timstt/skynemos)
 <sub>solo · AI-assisted</sub>
 
@@ -87,7 +70,9 @@ Telegram bot that takes over monthly money collection for shared subscriptions a
 `Python` `aiogram` `PostgreSQL`
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### 🗺️ [Roadmap Hub](https://github.com/timstt/roadmap-hub)
 <sub>solo · 🚧 in progress</sub>
