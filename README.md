@@ -22,9 +22,10 @@
 ```csharp
 var tymofii = new Engineer
 {
-    Role      = "Aspiring PM · .NET / Backend dev",
-    Learning  = ["Scrum & Kanban", "Requirements & User Stories", "Estimation: PERT, RICE, WSJF", "Budgeting & EVM"],
-    Building  = "Roadmap Hub — feedback & roadmap voting app, my path to full-stack",
+    Role       = "Aspiring PM · .NET / Backend dev",
+    Learning   = ["Scrum & Kanban", "Requirements & User Stories",
+                  "Estimation: PERT, RICE, WSJF", "Budgeting & EVM"],
+    Building   = "Roadmap Hub: feedback & roadmap voting app, my path to full-stack",
     LookingFor = "Junior PM or .NET / backend role",
 };
 ```
