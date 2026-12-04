@@ -135,7 +135,7 @@ Users submit and vote on ideas, the team prioritizes them by **RICE**, and a pub
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 </td></tr>
-<tr><td><b>Leveling up 🌱</b></td><td>
+<tr><td><b>Learning now 🌱</b></td><td>
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -143,12 +143,6 @@ Users submit and vote on ideas, the team prioritizes them by **RICE**, and a pub
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-<br>
-![Requirements](https://img.shields.io/badge/Requirements_%26_User_Stories-555?style=flat-square&logo=bookstack&logoColor=white)
-![Estimation](https://img.shields.io/badge/Estimation-PERT_·_RICE_·_WSJF-555?style=flat-square&logo=googlesheets&logoColor=white)
-![Budgeting](https://img.shields.io/badge/Budgeting_%26_EVM-555?style=flat-square&logo=cashapp&logoColor=white)
-![Risk](https://img.shields.io/badge/Risk_management-555?style=flat-square&logo=shieldsdotio&logoColor=white)
-![Release](https://img.shields.io/badge/Release_%26_support_(SLA)-555?style=flat-square&logo=rocket&logoColor=white)
 
 </td></tr>
 </table>
