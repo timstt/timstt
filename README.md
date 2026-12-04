@@ -19,7 +19,7 @@
 
 ## 🧭 Right now
 
-- 📚 **Learning:** full-stack web development: JavaScript & TypeScript, React, Express, PostgreSQL, Docker. Also going deeper into ASP.NET MVC for backend roles.
+- 📚 **Learning:** full-stack web development: JavaScript & TypeScript, React, Express, PostgreSQL, Docker.
 - 🛠️ **Building:** **Roadmap Hub**, a feedback & roadmap voting web app, my path to full-stack.
 - 🎯 **Looking for:** junior PM or .NET / backend role.
 
