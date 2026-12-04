@@ -29,15 +29,7 @@
 
 I don't just write code — I take a product from an idea to a release. That's how I ran **Car Shipping System**:
 
-```mermaid
-flowchart LR
-    A[💡 Idea] --> B[📄 Charter & SRS<br/>Confluence]
-    B --> C[🗂️ WBS & risks]
-    C --> D[📋 Backlog<br/>Jira]
-    D --> E[🔁 Scrum sprints<br/>Kanban board]
-    E --> F[✅ UAT]
-    F --> G[🚀 Release notes]
-```
+**💡 Idea** → **📄 Charter & SRS** *(Confluence)* → **🗂️ WBS & risks** → **📋 Backlog** *(Jira)* → **🔁 Scrum sprints** *(Kanban board)* → **✅ UAT** → **🚀 Release notes**
 
 ---
 
