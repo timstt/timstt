@@ -3,7 +3,7 @@
 <div align="center">
 
 <a href="https://github.com/timstt">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=512BD4&center=true&vCenter=true&width=620&lines=Aspiring+Project+Manager;.NET+%2F+Backend+Developer;Software+Engineering+student+%40+KNU;I+plan+it.+I+build+it.+I+ship+it." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=512BD4&center=true&vCenter=true&width=620&lines=Aspiring+Project+Manager;Technical+background%3A+.NET+%26+Python;Software+Engineering+student+%40+KNU;I+plan+it.+I+build+it.+I+ship+it." alt="Typing SVG" />
 </a>
 
 2nd-year Software Engineering student at **Taras Shevchenko National University of Kyiv (KNU)**<br>
@@ -21,7 +21,7 @@
 
 - 📚 **Learning:** full-stack web development: JavaScript & TypeScript, React, Express, PostgreSQL, Docker.
 - 🛠️ **Building:** **Roadmap Hub**, a feedback & roadmap voting web app, my path to full-stack.
-- 🎯 **Looking for:** junior PM or .NET / backend role.
+- 🎯 **Looking for:** Junior Project Manager / Project Coordinator role. My .NET & Python background is a plus: I understand how the team builds the product.
 
 ---
 
@@ -40,7 +40,7 @@ I don't just write code — I take a product from an idea to a release. That's h
 <td width="50%" valign="top">
 
 ### 🚗 [Car Shipping System](https://github.com/timstt/car-shipping-system)
-<sub>solo · developer + PM</sub>
+<sub>solo · PM + developer</sub>
 
 Ordering cars from US auctions and shipping them to the client.
 
@@ -123,7 +123,18 @@ Users submit and vote on ideas, the team prioritizes them by **RICE**, and a pub
 
 ## 🛠️ Tech Stack
 
+My technical edge as a PM: I can read the code, estimate tasks realistically and talk to developers in their terms.
+
 <table>
+<tr><td><b>Project management</b></td><td>
+
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white)
+![Scrum](https://img.shields.io/badge/Scrum-6DB33F?style=flat-square)
+![Kanban](https://img.shields.io/badge/Kanban-0079BF?style=flat-square)
+![UML](https://img.shields.io/badge/UML-FABD14?style=flat-square)
+
+</td></tr>
 <tr><td><b>Backend</b></td><td>
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
@@ -138,15 +149,6 @@ Users submit and vote on ideas, the team prioritizes them by **RICE**, and a pub
 
 ![MS SQL Server](https://img.shields.io/badge/MS_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=flat-square)
-
-</td></tr>
-<tr><td><b>Project management</b></td><td>
-
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white)
-![Scrum](https://img.shields.io/badge/Scrum-6DB33F?style=flat-square)
-![Kanban](https://img.shields.io/badge/Kanban-0079BF?style=flat-square)
-![UML](https://img.shields.io/badge/UML-FABD14?style=flat-square)
 
 </td></tr>
 <tr><td><b>Tools</b></td><td>
