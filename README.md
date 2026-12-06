@@ -132,7 +132,15 @@ My technical edge as a PM: I can read the code, estimate tasks realistically and
 ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white)
 ![Scrum](https://img.shields.io/badge/Scrum-6DB33F?style=flat-square)
 ![Kanban](https://img.shields.io/badge/Kanban-0079BF?style=flat-square)
+![Miro](https://img.shields.io/badge/Miro-050038?style=flat-square&logo=miro&logoColor=white)
+
+</td></tr>
+<tr><td><b>Analysis & docs</b></td><td>
+
 ![UML](https://img.shields.io/badge/UML-FABD14?style=flat-square)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 </td></tr>
 <tr><td><b>Backend</b></td><td>
@@ -151,14 +159,10 @@ My technical edge as a PM: I can read the code, estimate tasks realistically and
 ![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=flat-square)
 
 </td></tr>
-<tr><td><b>Tools</b></td><td>
+<tr><td><b>Dev tools</b></td><td>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Miro](https://img.shields.io/badge/Miro-050038?style=flat-square&logo=miro&logoColor=white)
 
 </td></tr>
 <tr><td><b>Learning now 🌱</b></td><td>
