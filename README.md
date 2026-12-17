@@ -71,6 +71,8 @@ Telegram bot that takes over monthly money collection for shared subscriptions a
 
 Users submit and vote on ideas, the team prioritizes them by **RICE**, and a public roadmap shows what's next.
 
+- Run as a **Scrum** project: two-week sprints in **Jira**, MoSCoW backlog, change requests, docs in **Confluence**
+
 `TypeScript` `Express` `PostgreSQL` `React`
 
 </td>
